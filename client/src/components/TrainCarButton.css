@@ -1,0 +1,42 @@
+/* Train Car Button Styles */
+.train-car-button {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: rgba(139, 92, 246, 0.2);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.train-car-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+  background-color: rgba(139, 92, 246, 0.03);
+  border-color: rgba(139, 92, 246, 0.25);
+}
+
+.train-car-button.selected {
+  box-shadow: 0 4px 16px rgba(139, 92, 246, 0.4);
+  background-color: white;
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+/* Train car container for layout */
+.train-cars-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .train-car-button svg {
+    width: 80px;
+    height: 48px;
+  }
+
+  .train-cars-container {
+    gap: 5px;
+  }
+}
